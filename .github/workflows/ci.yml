@@ -62,7 +62,7 @@ jobs:
         run: npm ci --no-audit --no-fund
 
       - name: Grype on every installed package at high, with no allowlist
-        uses: anchore/scan-action@27805bf3b4e84b4a5c980df22ed233c00390a439 # v7.4.2
+        uses: anchore/scan-action@11983a512817154c80a9db660c1a184be7513ed6 # v7.4.3
         with:
           path: .
           fail-build: true
@@ -131,4 +131,4 @@ jobs:
     timeout-minutes: 5
     steps:
       - name: Review the dependencies this pull request adds
-        uses: actions/dependency-review-action@a1d282b36b6f3519aa1f3fc636f609c47dddb294 # v5.0.0
+        uses: actions/dependency-review-action@bbc44d14a204704ccc493733616cd1e93a0321ec # v5.0.1
